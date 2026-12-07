@@ -15,7 +15,7 @@ are what improve the products, and we read every one.
 | A mistake in a README, an example or a demo app | Open an issue, or a pull request with the fix. |
 | A question about using a product | Ask in [Discussions](https://github.com/EyalSec/es-python/discussions), or email support@eyalsec.com. |
 | A security vulnerability in EyalSec itself | **Do not open an issue.** See [SECURITY.md](https://github.com/EyalSec/.github/blob/main/SECURITY.md). |
-| A question about your plan or account | sales@eyalsec.com |
+| A question about billing or your account | support@eyalsec.com |
 
 ## Before you post: three things to leave out
 

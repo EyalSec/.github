@@ -26,7 +26,7 @@ data worth stealing.
 
 ```bash
 # the real command comes from your dashboard's Machines page (one-time token, 10 minutes)
-curl -sSL -d "secret=abcd*****wxyz" https://eyalsec.com/install.sh | bash
+. <(curl -sSL -d "secret=abcd*****wxyz" https://eyalsec.com/install.sh)
 es-python app.py     # wherever you would type python
 ```
 
@@ -139,10 +139,11 @@ across 8 sources and 18 sinks are each reachable from a single URL.
 
 ## Get access
 
-**[Book a live demo](https://eyalsec.com/contact)** on your own code. No
-self-serve plan, no trial; pricing is metered by machines and events
-([eyalsec.com/pricing](https://eyalsec.com/pricing)). Once a plan is set up, you
-add a machine on your dashboard and run the one-line installer it gives you.
+**[Book a live demo](https://eyalsec.com/contact)** on your own code. Every
+account's first month is free, with es-python and es-chromium; after it you pay
+by card for what your machines use ([eyalsec.com/pricing](https://eyalsec.com/pricing)).
+Sign in, add a machine on your dashboard and run the one-line installer it gives
+you.
 `es-python` installs next to your normal Python and watches network input and
 file reads from the start; run your program through it, no code changes. Full guide:
 **[Quick start](https://eyalsec.com/docs/quick-start)**.
@@ -173,9 +174,7 @@ in EyalSec itself goes to security@eyalsec.com, under our
 
 - **[Website](https://eyalsec.com)** - what EyalSec does and how it installs
 - **[Documentation](https://eyalsec.com/docs)** - install, run, read events, configure rules
-- **[Research](https://eyalsec.com/research)** - write-ups on Python injection and runtime detection
-- **[Vulnerability guides](https://eyalsec.com/vulnerabilities)** - each injection class in Python, and how to fix it
-- **[Pricing](https://eyalsec.com/pricing)** - size machines and monthly events for a price
+- **[Pricing](https://eyalsec.com/pricing)** - how buying works, and a quote for your machines
 - **[Live attack demo](https://vp.eyalsec.com)** - a public app with real security holes, running on es-python: attack it from your browser and watch it get stopped
 - **[Security](https://eyalsec.com/security)** - the security model, and what leaves your machine
 - **[Book a live demo](https://eyalsec.com/contact)** - the way in
