@@ -32,6 +32,8 @@ es-python app.py     # wherever you would type python
 
 **Open source:** [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT) reports or blocks shell commands, `eval`/`exec`, pickle loads and outbound connections in any Python program, with the line that did it.
 
+**Learn:** [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for the common Python vulnerabilities.
+
 One real event, read line by line, is in the
 [es-python README](https://github.com/EyalSec/es-python#one-event). Docs:
 **[eyalsec.com/docs](https://eyalsec.com/docs)**. Access:
