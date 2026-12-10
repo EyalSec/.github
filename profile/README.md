@@ -34,6 +34,8 @@ es-python app.py     # wherever you would type python
 
 **Learn:** [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for the common Python vulnerabilities.
 
+**In your SIEM:** [eyalsec-forward](https://github.com/EyalSec/eyalsec-forward) (`pip install eyalsec-forward`, MIT) forwards es-python events to OpenTelemetry, Datadog, Sentry, Splunk, Elasticsearch, syslog or a webhook, so findings sit next to the logs and alerts your team already watches.
+
 One real event, read line by line, is in the
 [es-python README](https://github.com/EyalSec/es-python#one-event). Docs:
 **[eyalsec.com/docs](https://eyalsec.com/docs)**. Access:
