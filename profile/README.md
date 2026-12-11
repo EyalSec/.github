@@ -30,16 +30,17 @@ data worth stealing.
 es-python app.py     # wherever you would type python
 ```
 
-**Open source:** [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT) reports or blocks shell commands, `eval`/`exec`, pickle loads and outbound connections in any Python program, with the line that did it.
-
-**Learn:** [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for the common Python vulnerabilities.
-
-**In your SIEM:** [eyalsec-forward](https://github.com/EyalSec/eyalsec-forward) (`pip install eyalsec-forward`, MIT) forwards es-python events to OpenTelemetry, Datadog, Sentry, Splunk, Elasticsearch, syslog or a webhook, so findings sit next to the logs and alerts your team already watches.
-
 One real event, read line by line, is in the
 [es-python README](https://github.com/EyalSec/es-python#one-event). Docs:
-**[eyalsec.com/docs](https://eyalsec.com/docs)**. Access:
-**[book a live demo](https://eyalsec.com/contact)**.
+**[eyalsec.com/docs](https://eyalsec.com/docs)**. Create your account at
+[eyalsec.com](https://eyalsec.com/register). Your first month is free, and you
+add machines with no card.
+
+**Open source:** [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT) reports or blocks shell commands, `eval`/`exec`, pickle loads and outbound connections in any Python program, with the line that did it. Also `pip install pytest-eyalsec-guard` for pytest, and `brew install eyalsec/tap/eyalsec-guard`.
+
+**Learn:** [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for the common Python vulnerabilities. Examples: [python-web-security-examples](https://github.com/EyalSec/python-web-security-examples) for Django, Flask and FastAPI, and [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples) for AI agents, RAG pipelines and MCP servers, with [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`) for LangChain and LangGraph.
+
+**In your SIEM:** [eyalsec-forward](https://github.com/EyalSec/eyalsec-forward) (`pip install eyalsec-forward`, MIT) forwards es-python events to OpenTelemetry, Datadog, Sentry, Splunk, Elasticsearch, syslog or a webhook, so findings sit next to the logs and alerts your team already watches.
 
 **See it live at [vp.eyalsec.com](https://vp.eyalsec.com).** A public web app
 built with real security holes (SQL injection, command injection, unsafe file
@@ -145,10 +146,11 @@ across 8 sources and 18 sinks are each reachable from a single URL.
 
 ## Get access
 
-**[Book a live demo](https://eyalsec.com/contact)** on your own code. Every
-account's first month is free, with es-python and es-chromium; after it you pay
+Create your account at [eyalsec.com](https://eyalsec.com/register). Your
+first month is free, and you add machines with no card. It comes with es-python
+and es-chromium; after it you pay
 by card for what your machines use ([eyalsec.com/pricing](https://eyalsec.com/pricing)).
-Sign in, add a machine on your dashboard and run the one-line installer it gives
+Add a machine on your dashboard and run the one-line installer it gives
 you.
 `es-python` installs next to your normal Python and watches network input and
 file reads from the start; run your program through it, no code changes. Full guide:
@@ -183,7 +185,8 @@ in EyalSec itself goes to security@eyalsec.com, under our
 - **[Pricing](https://eyalsec.com/pricing)** - how buying works, and a quote for your machines
 - **[Live attack demo](https://vp.eyalsec.com)** - a public app with real security holes, running on es-python: attack it from your browser and watch it get stopped
 - **[Security](https://eyalsec.com/security)** - the security model, and what leaves your machine
-- **[Book a live demo](https://eyalsec.com/contact)** - the way in
+- **[Create your account](https://eyalsec.com/register)** - your first month is free, and you add machines with no card
+- **[Contact](https://eyalsec.com/contact)** - write to us
 
 ### Repositories
 
