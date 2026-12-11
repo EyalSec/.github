@@ -9,6 +9,9 @@ contact_links:
   - name: Documentation
     url: https://eyalsec.com/docs
     about: Install, run, read events, write rules, run it in CI, use the API.
-  - name: Plans and access
+  - name: Create your account
+    url: https://eyalsec.com/register
+    about: Your first month is free, and you add machines with no card.
+  - name: Contact
     url: https://eyalsec.com/contact
-    about: Book a live demo. There is no self-serve plan and no trial.
+    about: Questions about access or billing.
