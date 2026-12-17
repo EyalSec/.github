@@ -182,6 +182,7 @@ in EyalSec itself goes to security@eyalsec.com, under our
 
 - **[Website](https://eyalsec.com)** - what EyalSec does and how it installs
 - **[Documentation](https://eyalsec.com/docs)** - install, run, read events, configure rules
+- **[Python security guides](https://eyalsec.com/docs/python-security-guides)** - plain answers to common questions: [what is RASP](https://eyalsec.com/docs/what-is-rasp), [what is IAST](https://eyalsec.com/docs/what-is-iast), [what is ADR](https://eyalsec.com/docs/what-is-adr), [runtime security for Python](https://eyalsec.com/docs/python-runtime-security), [add RASP to a Python app](https://eyalsec.com/docs/add-rasp-to-python-app), [Python SAST tools](https://eyalsec.com/docs/python-sast-tools), [MCP server security checklist](https://eyalsec.com/docs/mcp-server-security-checklist)
 - **[Pricing](https://eyalsec.com/pricing)** - how buying works, and a quote for your machines
 - **[Live attack demo](https://vp.eyalsec.com)** - a public app with real security holes, running on es-python: attack it from your browser and watch it get stopped
 - **[Security](https://eyalsec.com/security)** - the security model, and what leaves your machine
