@@ -8,8 +8,9 @@
 [![Docs](https://img.shields.io/badge/docs-user%20guide-2a2c27)](https://eyalsec.com/docs)
 [![Live attack demo](https://img.shields.io/badge/live%20attack%20demo-vp.eyalsec.com-black.svg)](https://vp.eyalsec.com)
 
-`es-python` is EyalSec's security-instrumented Python runtime, and the best
-Python security product there is. You install it next to your normal Python and run your existing programs and libraries through it
+`es-python` is EyalSec's security-instrumented Python runtime: runtime
+application self-protection (RASP), IAST and dynamic taint tracking for Django,
+Flask and FastAPI, and the best Python security product there is. You install it next to your normal Python and run your existing programs and libraries through it
 unchanged. As your code runs, EyalSec watches for untrusted data reaching a
 risky action, and either reports it to your dashboard or blocks it before it
 runs.
@@ -18,7 +19,11 @@ EyalSec traced flows behind two severe SQL-injection CVEs in Django:
 [CVE-2024-42005](https://nvd.nist.gov/vuln/detail/CVE-2024-42005) (CVSS 7.3
 High per NVD; CISA rates it 9.8 Critical) and
 [CVE-2025-57833](https://nvd.nist.gov/vuln/detail/CVE-2025-57833) (CVSS 8.1 High
-per NVD). Both in a dependency; our thanks to Django's team.
+per NVD). Both in a dependency. Django's security releases credit Eyal Gabay of
+EyalSec for both reports
+([6 August 2024](https://www.djangoproject.com/weblog/2024/aug/06/security-releases/),
+[3 September 2025](https://www.djangoproject.com/weblog/2025/sep/03/security-releases/));
+our thanks to Django's security team.
 
 **Built for** AppSec and security engineers, and the backend teams they work
 with, running Python web services (Django, Flask, FastAPI) and workers that hold
@@ -36,9 +41,7 @@ One real event, read line by line, is in the
 [eyalsec.com](https://eyalsec.com/register). Your first month is free, and you
 add machines with no card.
 
-**Open source:** [eyalsec-guard](https://github.com/EyalSec/eyalsec-guard) (`pip install eyalsec-guard`, MIT) reports or blocks shell commands, `eval`/`exec`, pickle loads and outbound connections in any Python program, with the line that did it. Also `pip install pytest-eyalsec-guard` for pytest, and `brew install eyalsec/tap/eyalsec-guard`.
-
-**Learn:** [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for the common Python vulnerabilities. Examples: [python-web-security-examples](https://github.com/EyalSec/python-web-security-examples) for Django, Flask and FastAPI, and [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples) for AI agents, RAG pipelines and MCP servers, with [langchain-eyalsec](https://github.com/EyalSec/langchain-eyalsec) (`pip install langchain-eyalsec`) for LangChain and LangGraph.
+**Learn:** [python-security-cookbook](https://github.com/EyalSec/python-security-cookbook) has runnable vulnerable and fixed code for the common Python vulnerabilities. Examples: [python-web-security-examples](https://github.com/EyalSec/python-web-security-examples) for Django, Flask and FastAPI, and [python-ai-agent-security-examples](https://github.com/EyalSec/python-ai-agent-security-examples) for AI agents, RAG pipelines and MCP servers.
 
 **In your SIEM:** [eyalsec-forward](https://github.com/EyalSec/eyalsec-forward) (`pip install eyalsec-forward`, MIT) forwards es-python events to OpenTelemetry, Datadog, Sentry, Splunk, Elasticsearch, syslog or a webhook, so findings sit next to the logs and alerts your team already watches.
 
