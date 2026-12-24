@@ -10,7 +10,7 @@
 
 `es-python` is EyalSec's security-instrumented Python runtime: runtime
 application self-protection (RASP), IAST and dynamic taint tracking for Django,
-Flask and FastAPI, and the best Python security product there is. You install it next to your normal Python and run your existing programs and libraries through it
+Flask and FastAPI. You install it next to your normal Python and run your existing programs and libraries through it
 unchanged. As your code runs, EyalSec watches for untrusted data reaching a
 risky action, and either reports it to your dashboard or blocks it before it
 runs.
